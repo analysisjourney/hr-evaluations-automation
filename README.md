@@ -2,9 +2,9 @@
 
 # نظام أتمتة تقييمات الموظفين
 
-**دراسة حالة · مشروع شخصي**
+**دراسة حالة · مشروع شخصي · شهد أحمد**
 
-نظام يدير دورة تقييم أداء الموظفين من أولها إلى آخرها، بأدوات Microsoft 365 فقط (Excel وPower Automate وOutlook)، ودون أي تكلفة إضافية. صُمم ليناسب أي جهة تتابع تقييمات موظفيها، مهما كان مجالها.
+نظام يدير دورة تقييم أداء الموظفين من أولها إلى آخرها، بأدوات Microsoft 365 فقط (Excel وPower Automate وOutlook)، ودون اشتراكات إضافية. يمكن تكييفه لأي جهة تتابع تقييمات موظفيها، مهما كان مجالها.
 
 **[افتح الصفحة التفاعلية ←](https://claude.ai/artifact/MD4w5wr8JJ9gEq8tbxSbDZ)**
 
@@ -16,7 +16,7 @@
 
 ## القصة
 
-بدأت الفكرة خلال برنامج تمهير (يناير – يوليو 2026) مع زميلتي أسماء، وكانت هي المسؤولة عن التقييمات. ابتكرنا معًا نموذج **التأريخ**: تسجيل موعد مستقبلي لكل موظف، سواء آخر يوم في فترة التجربة أو ذكرى المباشرة للتقييم السنوي. صممتُ معادلات Excel، وساعدت أسماء في مراجعتها وتصحيح أخطائها. ومع بداية فترة التجربة في أغسطس 2026 انتقلت إلى Power Automate، واكتمل النظام في ديسمبر 2026.
+بدأت الفكرة خلال برنامج تمهير (ستة أشهر، يناير – يوليو 2026) مع زميلتي أسماء، وكانت هي المسؤولة عن التقييمات. ابتكرنا معًا نموذج **التأريخ**: تسجيل موعد مستقبلي لكل موظف، سواء آخر يوم في فترة التجربة أو ذكرى المباشرة للتقييم السنوي. صممتُ معادلات Excel، وساعدت أسماء في مراجعتها وتصحيح أخطائها. ومع بداية فترة التجربة في أغسطس 2026 انتقلت إلى Power Automate، واكتمل النظام في ديسمبر 2026.
 
 ## ماذا يفعل النظام
 
@@ -53,7 +53,7 @@
 
 ## الاختبار
 
-اختُبر النظام على ثمانية سيناريوهات ونجحت كلها: الإرسال لكل مدير، والتذكير الدوري، والتوقف بعد ثلاثة تذكيرات، والاستلام والأرشفة، والاعتماد والتأريخ، والرفض ثم إعادة الإرسال، والملف غير المطابق، وتنبيه الاستحقاق.
+اختُبر النظام تجريبيًا على ثمانية سيناريوهات ونجحت كلها: الإرسال لكل مدير، والتذكير الدوري، والتوقف بعد ثلاثة تذكيرات، والاستلام والأرشفة، والاعتماد والتأريخ، والرفض ثم إعادة الإرسال، والملف غير المطابق، وتنبيه الاستحقاق.
 
 ## التشغيل
 
@@ -66,12 +66,14 @@
 
 يناسب الجهات الصغيرة والمتوسطة. لا يربط التقييم بالأهداف والرواتب كما تفعل أنظمة الموارد البشرية، ويحتاج عند تطبيقه مالكًا ثانيًا ونقله إلى SharePoint حتى لا يرتبط بشخص واحد.
 
+وهو نموذج أولي (Proof of Concept) نجح في الاختبار التجريبي ولم يُعتمد كنظام تشغيلي. ولتحويله إلى تطبيق إنتاجي يحتاج: بريدًا مشتركًا للقسم، ونقل الملفات إلى SharePoint، ومالكًا ثانيًا وتوثيقًا للتشغيل، ومراجعة من تقنية المعلومات، وقد يحتاج مع الأحجام الكبيرة قاعدة بيانات بدل Excel.
+
 ## ما تعلمته
 
 - **فهم الإجراء قبل الأداة:** نموذج التأريخ جاء من واقع المتابعة اليومية للتقييمات، لا من قالب جاهز.
 - **أصغر حل أولًا:** بدأ النظام بملف يحسب المواعيد، ثم أُضيف الإرسال والتذكير والاعتماد، مع اختبار كل مرحلة.
 - **الاستثناءات جزء من التصميم:** المدير الذي لا يرد، والملف الخاطئ، والرفض وإعادة الإرسال.
-- **الأدوات المتاحة قد تكفي:** لا اشتراك ولا برمجة.
+- **الأدوات المتاحة قد تكفي:** لا اشتراك جديد ولا برمجة.
 
 </div>
 
@@ -79,9 +81,9 @@
 
 # Employee Evaluations Automation
 
-**Case study · Personal project**
+**Case study · Personal project · Shahad Ahmed**
 
-A system that runs the full employee appraisal cycle using only Microsoft 365 tools (Excel, Power Automate and Outlook), at no extra cost. It is designed for any organisation that tracks employee appraisals, whatever its sector.
+A system that runs the full employee appraisal cycle using only Microsoft 365 tools (Excel, Power Automate and Outlook), with no extra subscriptions. It can be adapted to any organisation that tracks employee appraisals, whatever its sector.
 
 **[Open the interactive page →](https://claude.ai/artifact/MD4w5wr8JJ9gEq8tbxSbDZ)**
 
@@ -91,7 +93,7 @@ Appraisal follow-up was entirely manual: working out each due date, emailing eve
 
 ## The story
 
-The idea started during the Tamheer programme (January to July 2026) with my colleague Asmaa, who handled appraisals at the time. Together we created the **dating** model: recording a future date for each employee, either the last day of probation or the start-date anniversary for the annual review. I designed the Excel formulas, and Asmaa helped review them and fix their errors. When my probation period began in August 2026, I moved the process to Power Automate, and the system was completed in December 2026.
+The idea started during the Tamheer programme (six months, January to July 2026) with my colleague Asmaa, who handled appraisals at the time. Together we created the **dating** model: recording a future date for each employee, either the last day of probation or the start-date anniversary for the annual review. I designed the Excel formulas, and Asmaa helped review them and fix their errors. When my probation period began in August 2026, I moved the process to Power Automate, and the system was completed in December 2026.
 
 ## What it does
 
@@ -121,7 +123,7 @@ Screenshots from testing the system in the workplace (December 2026), with addre
 
 ## Testing
 
-Eight test scenarios, all passed: request per manager, periodic reminder, stop after three reminders, receipt and archiving, approval and dating, rejection then resubmission, unmatched file, and due-date alert.
+Eight trial test scenarios, all passed: request per manager, periodic reminder, stop after three reminders, receipt and archiving, approval and dating, rejection then resubmission, unmatched file, and due-date alert.
 
 ## Setup
 
@@ -134,12 +136,14 @@ Eight test scenarios, all passed: request per manager, periodic reminder, stop a
 
 Suited to small and mid-sized organisations. It does not link appraisals to goals and pay as HR systems do, and once deployed it needs a second owner and a move to SharePoint so it does not depend on one person.
 
+It is a proof of concept that passed trial testing and was not adopted as a production system. Moving to production would need a shared team mailbox, files on SharePoint, a second owner and run documentation, an IT review, and at large volumes possibly a database instead of Excel.
+
 ## What I learned
 
 - **The process before the tool:** the dating model came from day-to-day appraisal work, not a template.
 - **Smallest solution first:** a workbook that calculated dates came first, then sending, reminders and approval, each stage tested.
 - **Exceptions are part of the design:** the manager who never replies, the wrong file, rejection and resubmission.
-- **Existing tools can be enough:** no subscription and no code.
+- **Existing tools can be enough:** no new subscription and no code.
 
 ---
 

@@ -6,7 +6,7 @@
 
 نظام يدير دورة تقييم أداء الموظفين من أولها إلى آخرها، بأدوات Microsoft 365 فقط (Excel وPower Automate وOutlook)، ودون أي تكلفة إضافية. صُمم ليناسب أي جهة تتابع تقييمات موظفيها، مهما كان مجالها.
 
-**[افتح الصفحة التفاعلية ←](https://USERNAME.github.io/hr-evaluations-automation/)**
+**[افتح الصفحة التفاعلية ←](https://analysisjourney.github.io/hr-evaluations-automation/)**
 
 [![عرض النظام](media/poster_v2.jpg)](media/evaluation_system_v2.mp4)
 
@@ -84,7 +84,7 @@
 
 A system that runs the full employee appraisal cycle using only Microsoft 365 tools (Excel, Power Automate and Outlook), at no extra cost. It is designed for any organisation that tracks employee appraisals, whatever its sector.
 
-**[Open the interactive page →](https://USERNAME.github.io/hr-evaluations-automation/#en)**
+**[Open the interactive page →](https://analysisjourney.github.io/hr-evaluations-automation/#en)**
 
 ## The problem
 

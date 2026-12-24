@@ -6,9 +6,9 @@
 
 نظام يدير دورة تقييم أداء الموظفين من أولها إلى آخرها، بأدوات Microsoft 365 فقط (Excel وPower Automate وOutlook)، ودون أي تكلفة إضافية. صُمم ليناسب أي جهة تتابع تقييمات موظفيها، مهما كان مجالها.
 
-**[افتح الصفحة التفاعلية ←](https://analysisjourney.github.io/hr-evaluations-automation/)**
+**[افتح الصفحة التفاعلية ←](https://claude.ai/artifact/MD4w5wr8JJ9gEq8tbxSbDZ)**
 
-[![عرض النظام](media/poster_v2.jpg)](media/evaluation_system_v2.mp4)
+[![عرض النظام](media/poster_v2.jpg)](https://claude.ai/artifact/MD4w5wr8JJ9gEq8tbxSbDZ)
 
 ## المشكلة
 
@@ -34,10 +34,9 @@
 
 | المسار | المحتوى |
 |---|---|
-| `index.html` | الصفحة التفاعلية (عربي/إنجليزي) |
 | `flows/` | التدفقات الثلاثة بصيغة حزمة Power Automate |
 | `excel/` | ملف Excel بخمسة شيتات: لوحة التحكم، قاعدة الموظفين، سجل التقييمات، سجل الردود، التأريخ |
-| `media/` | فيديو العرض وصورة الغلاف ولقطات التشغيل |
+| `media/` | صورة الغلاف ولقطات التشغيل |
 
 > جميع البيانات في هذا المستودع **وهمية**، والعناوين بصيغة `example.com`. لا يحتوي على أي بيانات حقيقية لجهة أو موظفين.
 
@@ -84,7 +83,7 @@
 
 A system that runs the full employee appraisal cycle using only Microsoft 365 tools (Excel, Power Automate and Outlook), at no extra cost. It is designed for any organisation that tracks employee appraisals, whatever its sector.
 
-**[Open the interactive page →](https://analysisjourney.github.io/hr-evaluations-automation/#en)**
+**[Open the interactive page →](https://claude.ai/artifact/MD4w5wr8JJ9gEq8tbxSbDZ)**
 
 ## The problem
 
@@ -110,10 +109,9 @@ The idea started during the Tamheer programme (January to July 2026) with my col
 
 | Path | Contents |
 |---|---|
-| `index.html` | Interactive page (Arabic/English) |
 | `flows/` | The three flows as Power Automate packages |
 | `excel/` | Excel workbook with five sheets: dashboard, employees, appraisal log, replies log, dating |
-| `media/` | Demo video, poster and test-run screenshots |
+| `media/` | Poster and test-run screenshots |
 
 > All data in this repository is **fictional**, and addresses use `example.com`. It contains no real organisation or employee data.
 

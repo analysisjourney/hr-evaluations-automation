@@ -8,7 +8,7 @@
 
 **[افتح الصفحة التفاعلية ←](https://claude.ai/artifact/MD4w5wr8JJ9gEq8tbxSbDZ)**
 
-[![عرض النظام](media/poster_v2.jpg)](https://claude.ai/artifact/MD4w5wr8JJ9gEq8tbxSbDZ)
+[![عرض النظام](poster_v2.jpg)](https://claude.ai/artifact/MD4w5wr8JJ9gEq8tbxSbDZ)
 
 ## المشكلة
 
@@ -34,9 +34,9 @@
 
 | المسار | المحتوى |
 |---|---|
-| `flows/` | التدفقات الثلاثة بصيغة حزمة Power Automate |
-| `excel/` | ملف Excel بخمسة شيتات: لوحة التحكم، قاعدة الموظفين، سجل التقييمات، سجل الردود، التأريخ |
-| `media/` | صورة الغلاف ولقطات التشغيل |
+| `Flow1/2/3_*.zip` | التدفقات الثلاثة بصيغة حزمة Power Automate |
+| `Evaluation_System_Portfolio.xlsx` | ملف Excel بخمسة شيتات: لوحة التحكم، قاعدة الموظفين، سجل التقييمات، سجل الردود، التأريخ |
+| `*.jpg` | صورة الغلاف ولقطات التشغيل |
 
 > جميع البيانات في هذا المستودع **وهمية**، والعناوين بصيغة `example.com`. لا يحتوي على أي بيانات حقيقية لجهة أو موظفين.
 
@@ -44,12 +44,12 @@
 
 لقطات من اختبار النظام في بيئة العمل (ديسمبر 2026)، مع إخفاء العناوين وأسماء الأقسام وتفاصيل الجهة. بيانات الموظفين في الاختبار وهمية.
 
-| | |
-|---|---|
-| ![](media/proof/1_reminder.jpg) | ![](media/proof/2_due_alert.jpg) |
-| إيميل التذكير التلقائي | تنبيه الاستحقاق اليومي |
-| ![](media/proof/3_needs_review.jpg) | ![](media/proof/4_flow2.jpg) |
-| رد يحتاج مراجعة يدوية | التدفق الثاني داخل Power Automate |
+<p>
+<img src="1_reminder.jpg" alt="إيميل التذكير التلقائي" width="420">
+<img src="2_due_alert.jpg" alt="تنبيه الاستحقاق اليومي" width="420">
+<img src="3_needs_review.jpg" alt="رد يحتاج مراجعة يدوية" width="420">
+<img src="4_flow2.jpg" alt="التدفق الثاني داخل Power Automate" width="420">
+</p>
 
 ## الاختبار
 
@@ -58,7 +58,7 @@
 ## التشغيل
 
 1. ارفع ملف Excel إلى OneDrive for Business أو SharePoint.
-2. في Power Automate اختر **Import → Import Package (Legacy)** وارفع كل ملف من `flows/`.
+2. في Power Automate اختر **Import → Import Package (Legacy)** وارفع ملفات Flow الثلاثة.
 3. اربط الاتصالات (Excel Online (Business) وOffice 365 Outlook وOneDrive for Business)، ثم اختر ملف Excel في خطوات الجدول.
 4. استبدل عناوين `example.com` بالعناوين الفعلية.
 
@@ -109,15 +109,15 @@ The idea started during the Tamheer programme (January to July 2026) with my col
 
 | Path | Contents |
 |---|---|
-| `flows/` | The three flows as Power Automate packages |
-| `excel/` | Excel workbook with five sheets: dashboard, employees, appraisal log, replies log, dating |
-| `media/` | Poster and test-run screenshots |
+| `Flow1/2/3_*.zip` | The three flows as Power Automate packages |
+| `Evaluation_System_Portfolio.xlsx` | Excel workbook with five sheets: dashboard, employees, appraisal log, replies log, dating |
+| `*.jpg` | Poster and test-run screenshots |
 
 > All data in this repository is **fictional**, and addresses use `example.com`. It contains no real organisation or employee data.
 
 ## From the real test runs
 
-Screenshots from testing the system in the workplace (December 2026), with addresses, department names and organisation details hidden. The employee data in the tests is fictional. See `media/proof/`.
+Screenshots from testing the system in the workplace (December 2026), with addresses, department names and organisation details hidden. The employee data in the tests is fictional. See the `.jpg` files.
 
 ## Testing
 
@@ -126,7 +126,7 @@ Eight test scenarios, all passed: request per manager, periodic reminder, stop a
 ## Setup
 
 1. Upload the Excel file to OneDrive for Business or SharePoint.
-2. In Power Automate choose **Import → Import Package (Legacy)** and upload each file in `flows/`.
+2. In Power Automate choose **Import → Import Package (Legacy)** and upload each of the three Flow files.
 3. Connect Excel Online (Business), Office 365 Outlook and OneDrive for Business, then select the workbook in the table steps.
 4. Replace the `example.com` addresses with real ones.
 

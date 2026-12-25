@@ -2,7 +2,7 @@
 
 # نظام أتمتة تقييمات الموظفين
 
-**دراسة حالة · مشروع شخصي · شهد أحمد**
+**دراسة حالة · مشروع شخصي**
 
 نظام يدير دورة تقييم أداء الموظفين من أولها إلى آخرها، بأدوات Microsoft 365 فقط (Excel وPower Automate وOutlook)، ودون اشتراكات إضافية. يمكن تكييفه لأي جهة تتابع تقييمات موظفيها، مهما كان مجالها.
 
@@ -81,7 +81,7 @@
 
 # Employee Evaluations Automation
 
-**Case study · Personal project · Shahad Ahmed**
+**Case study · Personal project**
 
 A system that runs the full employee appraisal cycle using only Microsoft 365 tools (Excel, Power Automate and Outlook), with no extra subscriptions. It can be adapted to any organisation that tracks employee appraisals, whatever its sector.
 
